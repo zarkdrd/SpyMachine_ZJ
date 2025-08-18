@@ -1,0 +1,243 @@
+============================================================
+Time  2025/01/06 23:14:09 158 
+============================================================
+[2025/01/06 23:14:09 158] tts_local  1837 Linux  
+[2025/01/06 23:14:09 158] tts_local  1873 SYS_MSG_REGCB_LOCAL  
+[2025/01/06 23:14:09 158] tts_local  1888 last gc at  1736176449  
+[2025/01/06 23:14:09 158] tts_local  1873 SYS_MSG_REGCB_LOCAL  
+[2025/01/06 23:14:09 158] tts_local  1888 last gc at  1736176449  
+[2025/01/06 23:14:09 158] tts_local  1680 TTS_LOCAL_MSG_SSB  engine_type=local,voice_name=xiaoyan,text_encoding=UTF8,tts_res_path=fo|res/tts/xiaoyan.jet;fo|res/tts/common.jet,sample_rate=16000,speed=50,volume=100,pitch=50,rdn=3  
+[2025/01/06 23:14:09 158] tts_local  1572 fo|res/tts/xiaoyan.jet;fo|res/tts/common.jet  
+[2025/01/06 23:14:09 158] tts_local  1575 nil  
+[2025/01/06 23:14:09 158] tts_local  862  resource path:  fo|res/tts/xiaoyan.jet;fo|res/tts/common.jet  
+[2025/01/06 23:14:09 158] tts_local  890  Disperse res  
+[2025/01/06 23:14:09 158] tts_local  994  fo|res/tts/xiaoyan.jet  fo|res/tts/common.jet  
+[2025/01/06 23:14:09 158] tts_local  1579 res_change is  true  
+[2025/01/06 23:14:09 158] tts_local  1595 res change  
+[2025/01/06 23:14:09 158] tts_local  1398 lgi:  nil  nil  
+[2025/01/06 23:14:09 158] tts_local  862  resource path:  fo|res/tts/xiaoyan.jet;fo|res/tts/common.jet  
+[2025/01/06 23:14:09 158] tts_local  890  Disperse res  
+[2025/01/06 23:14:09 158] tts_local  852  file_type:  fo  file_path:  res/tts/xiaoyan.jet  
+[2025/01/06 23:14:09 158] tts_local  852  file_type:  fo  file_path:  res/tts/common.jet  
+[2025/01/06 23:14:09 158] tts_local  1426 fo  fo  res/tts/xiaoyan.jet  0  res/tts/common.jet  0  false  
+[2025/01/06 23:14:09 158] tts_local  1033 speech_plus_setting  0  
+[2025/01/06 23:14:09 158] tts_local  1041 fo  res/tts/xiaoyan.jet  0  0  
+[2025/01/06 23:14:09 163] tts_local  1045 res_ver  0  
+[2025/01/06 23:14:09 163] tts_local  1046 res appid5    
+[2025/01/06 23:14:09 163] tts_local  1047 res_new_old_mark  v5vn  
+[2025/01/06 23:14:09 163] tts_local  1048 res_usr_name    
+[2025/01/06 23:14:09 163] tts_local  1049 check ret  0  
+[2025/01/06 23:14:09 163] tts_local  1129 v5vn  
+[2025/01/06 23:14:09 164] tts_local  1182 res_expires is null  
+[2025/01/06 23:14:09 164] auth       360  read auth file failed! err=  11200  
+[2025/01/06 23:14:09 164] tts_local  1033 speech_plus_setting  0  
+[2025/01/06 23:14:09 164] tts_local  1041 fo  res/tts/common.jet  0  0  
+[2025/01/06 23:14:09 165] tts_local  1045 res_ver  0  
+[2025/01/06 23:14:09 165] tts_local  1046 res appid5    
+[2025/01/06 23:14:09 165] tts_local  1047 res_new_old_mark  v5vn  
+[2025/01/06 23:14:09 165] tts_local  1048 res_usr_name    
+[2025/01/06 23:14:09 165] tts_local  1049 check ret  0  
+[2025/01/06 23:14:09 165] tts_local  1129 v5vn  
+[2025/01/06 23:14:09 166] tts_local  1182 res_expires is null  
+[2025/01/06 23:14:09 166] tts_local  1475 v5vn  v5vn  
+[2025/01/06 23:14:09 166] auth       360  read auth file failed! err=  11200  
+[2025/01/06 23:14:09 166] tts_local  1518 fo  res/tts/xiaoyan.jet  135  fo  res/tts/common.jet  103  false  func(e806c0d0) 
+[2025/01/06 23:14:09 174] tts_local  1534 engine init success  
+[2025/01/06 23:14:09 175] tts_local  862  resource path:  fo|res/tts/xiaoyan.jet;fo|res/tts/common.jet  
+[2025/01/06 23:14:09 175] tts_local  890  Disperse res  
+[2025/01/06 23:14:09 175] tts_local  1597 reinit ret:  0  
+[2025/01/06 23:14:09 175] tts_local  1314 app auth  
+[2025/01/06 23:14:09 175] auth       687  app  nil  nil  nil  
+[2025/01/06 23:14:09 175] auth       744  ath rquest  {"authorize":[{"busin":"aisound","ver":"2.1.1"}]}  
+[2025/01/06 23:14:09 176] config     91   select default  
+[2025/01/06 23:14:09 176] config     113  use general cloud  
+[2025/01/06 23:14:09 176] transport  645  paramkvsport is   nil  
+[2025/01/06 23:14:09 176] transport  657  ns_enable=  1  
+[2025/01/06 23:14:09 177] transport  659  2017-08--24 is_ns_need_close =   nil  
+[2025/01/06 23:14:09 177] transport  665  net.nettype=  unknown  
+[2025/01/06 23:14:09 177] transport  675  url.full=  nil  
+[2025/01/06 23:14:09 177] transport  680  server_url_host=, server_url_port=, server_url_path=  open.xf-yun.com  nil  /msp.do  
+[2025/01/06 23:14:09 177] transport  907  net type:  unknown  
+[2025/01/06 23:14:09 177] transport  908  net operator:  def  
+[2025/01/06 23:14:09 177] transport  909  use proxy:  false  
+[2025/01/06 23:14:09 177] auth       799  not login!  
+[2025/01/06 23:14:09 177] auth       636  [session] send auth request  
+[2025/01/06 23:14:09 177] transport  1105 session.domain=  open.xf-yun.com  
+[2025/01/06 23:14:09 177] transport  1106 url.host=  open.xf-yun.com  
+[2025/01/06 23:14:09 178] transport  1083 NAMESERVER START  
+[2025/01/06 23:14:09 178] transport  1086 name =   ath  
+[2025/01/06 23:14:09 178] ns         634  ntt=  unknown  
+[2025/01/06 23:14:09 178] transport  1089 trans,ns_inprog =  0  
+[2025/01/06 23:14:09 178] ns         582  name server start  
+[2025/01/06 23:14:09 178] ns         588  ns_sub =   ath  
+[2025/01/06 23:14:09 178] ns         596  ns_host =   open.xf-yun.com  
+[2025/01/06 23:14:09 178] ns         475  ns_host=  open.xf-yun.com  
+[2025/01/06 23:14:09 178] ns         555  net_type =  standard  
+[2025/01/06 23:14:09 178] ns         556  cmwapascmnet =  
+[2025/01/06 23:14:09 178] ns         557  uniwapasuninet =  
+[2025/01/06 23:14:09 178] ns         558  ctwapasctnet =  
+[2025/01/06 23:14:09 178] ns         576  host=  hdns.xf-yun.com  
+[2025/01/06 23:14:09 178] network    263  gethostbyname  hdns.xf-yun.com  ns1  
+[2025/01/06 23:14:09 179] auth       643  0  
+[2025/01/06 23:14:09 179] auth       606  lver:  nil  
+[2025/01/06 23:14:09 179] auth       611  cfg_ver:  nil  
+[2025/01/06 23:14:09 179] transport  1860 transport_obj.send | in  
+[2025/01/06 23:14:09 179] transport  1866 self.msg_flag_q  table(e8028560) 
+[2025/01/06 23:14:09 179] transport  1867 self.msg_q  table(e802f010) 
+[2025/01/06 23:14:09 179] transport  1799 transport_obj.try2send | in  
+[2025/01/06 23:14:09 179] transport  1800 self.soc  nil  
+[2025/01/06 23:14:09 179] transport  1801 self.connected  false  
+[2025/01/06 23:14:09 179] transport  1802 self.latesterr  0  
+[2025/01/06 23:14:09 179] transport  1873 transport_obj.send | out  
+[2025/01/06 23:14:09 179] tts_local  1367 forbid_aisound =  nil  
+[2025/01/06 23:14:09 179] tts_local  1644 set voice name:  xiaoyan  
+[2025/01/06 23:14:09 179] tts_local  1646 set default voice name:  xiaoyan  
+[2025/01/06 23:14:09 179] tts_local  295  speed increase:  1  
+[2025/01/06 23:14:09 179] tts_local  308  rcn:  0  
+[2025/01/06 23:14:09 180] tts_local  321  bgs:  0  
+[2025/01/06 23:14:09 180] tts_local  647  v5vn  
+[2025/01/06 23:14:09 180] tts_local  696  fit:  false  
+[2025/01/06 23:14:09 180] tts_local  551  type:  speed  value:  50  weight:  50  double_weight:  100  
+[2025/01/06 23:14:09 180] tts_local  551  type:  pitch  value:  50  weight:  50  double_weight:  100  
+[2025/01/06 23:14:09 180] tts_local  551  type:  volume  value:  100  weight:  50  double_weight:  100  
+[2025/01/06 23:14:09 181] tts_local  580  sample_rate:  528  
+[2025/01/06 23:14:09 181] tts_local  593  text_encoding:  65001  
+[2025/01/06 23:14:09 181] tts_local  614  rdn:  0  
+[2025/01/06 23:14:09 181] tts_local  627  effect:  0  
+[2025/01/06 23:14:09 181] tts_local  1738 tts_local.ssb ret:  0  
+[2025/01/06 23:14:09 181] tts_local  1888 last gc at  1736176449  
+[2025/01/06 23:14:09 182] tts_local  1746 TTS_LOCAL_MSG_TEXT  
+[2025/01/06 23:14:09 182] tts_local  1753 base64 =  56iL5bqP5ZCv5Yqo5a6M5q+V77yM5byA5aeL5o6l5pS25oyH5Luk  
+[2025/01/06 23:14:09 182] tts_local  1888 last gc at  1736176449  
+[2025/01/06 23:14:09 185] network    245  dns resp  0  ns1  
+[2025/01/06 23:14:09 185] ns         422  ns dns ok  101.200.180.128  
+[2025/01/06 23:14:09 186] ns         202  iplist not avail  
+[2025/01/06 23:14:09 186] ns         429  is_voicecloud_ip=  0  
+[2025/01/06 23:14:09 186] ns         436  ip_is_expected=  true  
+[2025/01/06 23:14:09 186] ns         444  ip_is_expected=  true  
+[2025/01/06 23:14:09 186] network    445  gethttpresp2  101.200.180.128  80  ns2  
+[2025/01/06 23:14:09 186] network    465  prot_type  tcp  
+[2025/01/06 23:14:09 193] transport  194  [dns] [1] response 125.254.169.47  
+[2025/01/06 23:14:09 193] transport  202  125  254  169  47  
+[2025/01/06 23:14:09 193] transport  204  ipv =  v4  
+[2025/01/06 23:14:09 193] transport  208  dns ip is v4  
+[2025/01/06 23:14:09 193] transport  130  iplist not avail  
+[2025/01/06 23:14:09 194] transport  247  no iplist now  
+[2025/01/06 23:14:09 194] network    95   iptoenv ,  ipcache  open.xf-yun.com  def  125.254.169.47  
+[2025/01/06 23:14:09 195] transport  291  dns cb start conn  
+[2025/01/06 23:14:09 195] transport  1304 [soc] connect   125.254.169.47  1028  
+[2025/01/06 23:14:09 195] transport  1316 mspsoc.open,prot_type=  tcp  
+[2025/01/06 23:14:09 220] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  212  ,data:  udata(e8040de8) 
+[2025/01/06 23:14:09 221] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  4422  ,data:  udata(e8008318) 
+[2025/01/06 23:14:09 221] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  7660  ,data:  udata(e80830a8) 
+[2025/01/06 23:14:09 221] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  10120  ,data:  udata(e80088c8) 
+[2025/01/06 23:14:09 221] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  3618  ,data:  udata(e807c5e8) 
+[2025/01/06 23:14:09 221] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  7266  ,data:  udata(e8028538) 
+[2025/01/06 23:14:09 222] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  4806  ,data:  udata(e807d218) 
+[2025/01/06 23:14:09 222] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  9186  ,data:  udata(e8009578) 
+[2025/01/06 23:14:09 222] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e807d558) 
+[2025/01/06 23:14:09 222] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e803b818) 
+[2025/01/06 23:14:09 223] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e8054dd8) 
+[2025/01/06 23:14:09 223] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e8093018) 
+[2025/01/06 23:14:09 223] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e8093068) 
+[2025/01/06 23:14:09 223] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e802f568) 
+[2025/01/06 23:14:09 223] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e8030958) 
+[2025/01/06 23:14:09 224] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e8040d98) 
+[2025/01/06 23:14:09 224] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e8083b98) 
+[2025/01/06 23:14:09 224] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e8041518) 
+[2025/01/06 23:14:09 224] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e8032d78) 
+[2025/01/06 23:14:09 224] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e8034af8) 
+[2025/01/06 23:14:09 225] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e807eda8) 
+[2025/01/06 23:14:09 225] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e8021bc8) 
+[2025/01/06 23:14:09 225] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e807fc18) 
+[2025/01/06 23:14:09 225] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e8032818) 
+[2025/01/06 23:14:09 226] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e8031258) 
+[2025/01/06 23:14:09 226] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  512  ,data:  udata(e802fad8) 
+[2025/01/06 23:14:09 226] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  21  ,nSize:  160  ,data:  udata(e8030da8) 
+[2025/01/06 23:14:09 226] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  39  ,nSize:  212  ,data:  udata(e8092e68) 
+[2025/01/06 23:14:09 226] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  39  ,nSize:  5572  ,data:  udata(e8084cb8) 
+[2025/01/06 23:14:09 227] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  39  ,nSize:  7960  ,data:  udata(e807f8b8) 
+[2025/01/06 23:14:09 227] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  39  ,nSize:  6760  ,data:  udata(e807bbe8) 
+[2025/01/06 23:14:09 227] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  39  ,nSize:  6546  ,data:  udata(e8083f68) 
+[2025/01/06 23:14:09 227] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  39  ,nSize:  7352  ,data:  udata(e8009688) 
+[2025/01/06 23:14:09 228] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  39  ,nSize:  3414  ,data:  udata(e8076c58) 
+[2025/01/06 23:14:09 228] tts_local  954  TTS_LOCAL_CB_OUTPUT  nCode:  528  ,ced:  39  ,nSize:  10494  ,data:  udata(e8076ca8) 
+[2025/01/06 23:14:09 228] tts_local  941  TTS_LOCAL_CB_END  0  nil  
+[2025/01/06 23:14:09 231] network    350  connected  ns2  
+[2025/01/06 23:14:09 231] network    353  send ok  268  ns2  
+[2025/01/06 23:14:09 239] tts_local  1795 TTS_LOCAL_MSG_END  0  
+[2025/01/06 23:14:09 239] tts_local  1199 plog_process  {"stime":"2025/01/06 23:14:09 152","hints":"Normal","u_frs":77,"ret":0,"u_lrs":86,"csid":"ctts1PdHHBHOx6uHS0zraaWPKCe9uvTCB4","dur":86,"u_txt":3}  nil  
+[2025/01/06 23:14:09 240] tts_local  1888 last gc at  1736176449  
+[2025/01/06 23:14:09 437] transport  473  [soc] [1] connected  
+[2025/01/06 23:14:09 437] transport  1799 transport_obj.try2send | in  
+[2025/01/06 23:14:09 437] transport  1800 self.soc  udata(e8008758) 
+[2025/01/06 23:14:09 437] transport  1801 self.connected  true  
+[2025/01/06 23:14:09 437] transport  1802 self.latesterr  0  
+[2025/01/06 23:14:09 437] transport  1819 transport:try2send,#msg_q=  1  
+[2025/01/06 23:14:09 438] transport  1359 build http request.  
+[2025/01/06 23:14:09 438] transport  1476 POST /msp.do HTTP/1.1
+X-Sub: auth
+X-Par: ver=MSSP+0%2E9&sub=auth&cmd=rath&key=08oi0hMq3wdDo=
+Host: open.xf-yun.com
+CT: multipart/mixed;boundary=--
+CL: 395
+
+----
+Content-Length:48
+Content-Type:text/appinfo
+Content-Encoding:gzip
+
+36
+xœËN­´5JJ2ON6O474N5771OM6M12HM3MN3±LI1  
+[2025/01/06 23:14:09 438] transport  1819 transport:try2send,#msg_q=  0  
+[2025/01/06 23:14:09 438] network    362  readable  ns2  
+[2025/01/06 23:14:09 439] network    366  HTTP/1.1 200 OK
+Server: iflytek/hdns
+Date: Mon, 06 Jan 2025 15:14:09 GMT
+Content-Type: application/json
+Content-Length: 314
+Connection: close
+
+{"dns":[{"host":"open.xf-yun.com","sip":[{"svc":"ath","ips":[{"ip":"121.37.220.137","port":80,"idc":"gz"},{"ip":"121.37.244.117","port":80,"idc":"gz"}],"ttl":6000,"compel":0}]}],"default":[{"host":"open.xf-yun.com","sip":[{"svc":"ath","ips":[{"ip":"121.37.244.117","port":80,"idc":"gz"}],"ttl":6000,"compel":0}]}]}  
+[2025/01/06 23:14:09 439] ns         253  name server http resp  0  
+[2025/01/06 23:14:09 439] ns         266  ns response OK for this time!  
+[2025/01/06 23:14:09 439] ns         277  from_server=  iflytek/hdns  
+[2025/01/06 23:14:09 439] ns         360  compel :  0  
+[2025/01/06 23:14:09 439] transport  1063 ns_ip =   121.37.220.137  
+[2025/01/06 23:14:09 439] transport  1064 ip_type =  assigned_athopen.xf-yun.com_host  
+[2025/01/06 23:14:09 439] ns         670  no data in ns_q  
+[2025/01/06 23:14:09 439] ns         671  conti_ns,ns_inprog =   1  
+[2025/01/06 23:14:09 439] transport  482  [soc] [1] send ok  558  
+[2025/01/06 23:14:09 439] transport  1799 transport_obj.try2send | in  
+[2025/01/06 23:14:09 439] transport  1800 self.soc  udata(e8008758) 
+[2025/01/06 23:14:09 439] transport  1801 self.connected  true  
+[2025/01/06 23:14:09 439] transport  1802 self.latesterr  0  
+[2025/01/06 23:14:09 439] transport  1819 transport:try2send,#msg_q=  0  
+[2025/01/06 23:14:09 502] transport  494  [soc] [1] readable  
+[2025/01/06 23:14:09 502] transport  1767 HTTP/1.1 200 OK
+Content-Length: 65
+X-Req-Date: 2025/01/06 23:14:09 475
+X-Par: ver=MSSP+0%2E9&ret=0&key=09qbRtM9VQrtD6azCNNoKrKv9l1KhZRCES5JcSPLsoPDfRLCQzXeD8nw==
+CE: gzip
+CT: binary/authinfo
+CL: 65
+Content-Length: 65
+X-Res-Date: 2025/01/06 23:14:09 489
+
+58
+xœ«VJÌ,Î/ÍKQ²ªV*K-R²R2RÒQJ*-	¤å%e¥”€by9™¹™%JVF†µµµ  
+[2025/01/06 23:14:09 502] transport  1494 a_complete_httpmessage  200  
+[2025/01/06 23:14:09 502] transport  1604 is_update  true  
+[2025/01/06 23:14:09 502] transport  1608 port updated  1028  
+[2025/01/06 23:14:09 502] transport  1610 switch  1028  
+[2025/01/06 23:14:09 502] auth       455  [trans] [id = table: 0x7fd0e80085f0;;;=0===;auth] readable  
+[2025/01/06 23:14:09 502] network    90   ipfromenv ,  ipcache  open.xf-yun.com  def  125.254.169.47  
+[2025/01/06 23:14:09 502] transport  978  unexpected cached ip  
+[2025/01/06 23:14:09 502] network    95   iptoenv ,  ipcache  open.xf-yun.com  def  nil  
+[2025/01/06 23:14:09 503] transport  1332 [soc] disconnect   
+[2025/01/06 23:14:09 503] transport  991  transport clean  
+[2025/01/06 23:14:09 503] auth       491  auth_json=  udata(e8047bb8) 
+[2025/01/06 23:14:09 503] auth       492  tostring(auth_json)=  {"aisound":{"ver":"2","bus":{"forbid":"0","nlimit":2010}}}  
+[2025/01/06 23:14:09 503] auth       86   aisound  app  nil  nil  {"aisound":{"ver":"2","bus":{"forbid":"0","nlimit":2010}}}  
+[2025/01/06 23:14:09 503] auth       165  auth get aisound_res_id  nil  
+[2025/01/06 23:14:09 504] auth       512  auth ok!  
